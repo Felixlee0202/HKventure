@@ -1,0 +1,1106 @@
+    [
+      {
+        "name": {
+          "en": "The Peak",
+          "zh": "太平山頂",
+          "es": "The Peak",
+          "fr": "The Peak",
+          "de": "The Peak"
+        },
+        "summary": {
+          "en": "The Peak is Hong Kong’s most famous lookout, offering sweeping, open-air views across Victoria Harbour and a dramatic skyline that shifts from glittering glass by day to a sea of lights at night. Visitors typically ride the historic Peak Tram, then explore the Peak Circle Walk for quieter vantage points framed by lush greenery. Cafés, shops, and an observation deck make it easy to linger, while nearby trails provide a quick escape into nature right above the city.",
+          "zh": "太平山頂是香港最著名的觀景地點，視野遼闊，可俯瞰維多利亞港與壯麗的天際線。白日玻璃建築閃耀，入夜則化作萬家燈火。遊客常搭乘歷史悠久的山頂纜車前往，亦可沿山頂環迴步行徑漫步，在綠意環繞中尋找更清幽的觀景點。山頂設有餐廳與商店，觀景台適合久留；若想貼近自然，附近亦有方便易走的郊遊徑可供探索。",
+          "es": "The Peak es el mirador más famoso de Hong Kong, con amplias vistas de Victoria Harbour y un perfil urbano que cambia del brillo diurno a un mar de luces por la noche. Muchos llegan en el histórico Peak Tram y continúan por el Peak Circle Walk para encontrar rincones tranquilos rodeados de vegetación. Hay cafés, tiendas y una plataforma de observación para disfrutar sin prisas, además de senderos cercanos que permiten una escapada breve a la naturaleza sobre la ciudad.",
+          "fr": "The Peak est le point de vue le plus célèbre de Hong Kong, offrant de vastes panoramas sur le port Victoria et une skyline qui passe d’un éclat de verre le jour à une mer de lumières la nuit. On y accède souvent par le Peak Tram, puis l’on peut suivre le Peak Circle Walk pour trouver des points de vue plus calmes au milieu d’une végétation luxuriante. Cafés, boutiques et terrasse d’observation invitent à prolonger la visite, tandis que des sentiers voisins offrent une parenthèse nature au-dessus de la ville.",
+          "de": "The Peak ist der bekannteste Aussichtspunkt Hongkongs und bietet weitläufige Blicke über den Victoria Harbour und eine Skyline, die sich vom glänzenden Tageslicht in ein Meer aus Lichtern bei Nacht verwandelt. Viele fahren mit der historischen Peak Tram hinauf und erkunden anschließend den Peak Circle Walk, um ruhigere Aussichtspunkte zwischen üppigem Grün zu finden. Cafés, Geschäfte und eine Aussichtsplattform laden zum Verweilen ein, während nahegelegene Wege einen schnellen Naturabstecher hoch über der Stadt ermöglichen."
+        },
+        "category": "Landmark",
+        "district": "Central and Western",
+        "transport": "Peak Tram; Bus 15; Minibus 1",
+        "latitude": 22.2758,
+        "longitude": 114.1455,
+        "photos": ["peak_1.jpg"],
+        "rating": 4.7
+      },
+      {
+        "name": {
+          "en": "Temple Street Night Market",
+          "zh": "廟街夜市",
+          "es": "Mercado Nocturno de Temple Street",
+          "fr": "Marché de nuit de Temple Street",
+          "de": "Temple-Street-Nachtmarkt"
+        },
+        "summary": {
+          "en": "Temple Street Night Market is a lively maze of stalls, neon signs, and sizzling woks. After dusk, the streets fill with vendors selling trinkets, clothing, and gadgets, while the aroma of stir‑fries and clay‑pot rice drifts from dai pai dongs. Fortune tellers set up along the pavement and buskers add rhythm to the bustle. It’s one of the best places to experience classic Kowloon street life—affordable, energetic, and irresistibly photogenic.",
+          "zh": "廟街夜市在霓虹與鑊氣中展現熱鬧本色。入夜後，攤檔林立，販售小玩意與服飾；大牌檔的鑊氣與煲仔飯香四溢，路邊還有算命攤與街頭表演為夜色添彩。這裡展現九龍街頭的原味風情：親民、活力、充滿拍照魅力。",
+          "es": "El Mercado Nocturno de Temple Street es un laberinto animado de puestos, letreros de neón y woks chisporroteando. Al anochecer, los vendedores ofrecen baratijas, ropa y gadgets, mientras el aroma de salteados y arroz en ollas de barro llega desde los dai pai dongs. Adivinos y músicos callejeros completan la escena. Es un lugar ideal para vivir la vida callejera clásica de Kowloon: económico, vibrante y muy fotogénico.",
+          "fr": "Le marché de nuit de Temple Street est un labyrinthe animé d’étals, d’enseignes au néon et de woks crépitants. À la tombée de la nuit, les vendeurs proposent bibelots, vêtements et gadgets, tandis que les parfums des sautés et du riz en pot de terre s’échappent des dai pai dongs. Diseurs de bonne aventure et musiciens de rue complètent l’ambiance. C’est un lieu emblématique pour goûter à la vie de rue de Kowloon—abordable, énergique et très photogénique.",
+          "de": "Der Temple-Street-Nachtmarkt ist ein lebhaftes Labyrinth aus Ständen, Neonlichtern und zischenden Woks. Nach Einbruch der Dunkelheit bieten Händler Trödel, Kleidung und Gadgets an, während Düfte von Pfannengerichten und Tontopfreis aus den Dai-Pai-Dong-Garküchen herüberwehen. Wahrsager und Straßenmusiker prägen die Szenerie. Ein idealer Ort, um klassisches Kowlooner Straßenleben zu erleben—preiswert, energiegeladen und äußerst fotogen."
+        },
+        "category": "Shopping",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Jordan Station Exit A; Walk 5 min",
+        "latitude": 22.3073,
+        "longitude": 114.1701,
+        "photos": ["temple_street_1.jpg"],
+        "rating": 4.3
+      },
+      {
+        "name": {
+          "en": "Man Mo Temple",
+          "zh": "文武廟",
+          "es": "Templo Man Mo",
+          "fr": "Temple Man Mo",
+          "de": "Man-Mo-Tempel"
+        },
+        "summary": {
+          "en": "Man Mo Temple is a serene sanctuary amid the city’s rush, honoring the deities of literature (Man) and war (Mo). Inside, giant incense coils release curling streams of smoke that soften the light and perfume the air. The temple’s dark wooden beams, red pillars, and timeworn plaques recall 19th‑century craftsmanship. Visitors come to reflect, make offerings, and glimpse a living tradition that continues to anchor the neighborhood.",
+          "zh": "文武廟在繁忙城巿之中自有一份寧靜，供奉文帝與武帝。殿內巨型香環縈繞，煙霧裊裊，光線在煙影中柔和漫散。木樑紅柱與古匾訴說十九世紀工藝與歷史。人們來此靜心、祈願，亦看見延續至今的在地信仰文化。",
+          "es": "El Templo Man Mo es un santuario sereno en medio del ritmo urbano, dedicado a los dioses de la literatura (Man) y la guerra (Mo). En su interior, enormes espirales de incienso perfuman el aire y suavizan la luz. Las vigas de madera oscura, los pilares rojos y las placas antiguas evocan la artesanía del siglo XIX. Los visitantes acuden para reflexionar, hacer ofrendas y contemplar una tradición viva que aún sostiene al barrio.",
+          "fr": "Le temple Man Mo est un havre de tranquillité au cœur de la ville, dédié aux divinités de la littérature (Man) et de la guerre (Mo). À l’intérieur, d’immenses spirales d’encens diffusent un parfum délicat et tamisent la lumière. Poutres de bois sombre, piliers rouges et anciennes plaques évoquent un savoir‑faire du XIXe siècle. On vient s’y recueillir, faire des offrandes et découvrir une tradition vivante qui continue d’ancrer le quartier.",
+          "de": "Der Man-Mo-Tempel ist ein ruhiger Zufluchtsort inmitten des Stadtlebens und den Göttern der Literatur (Man) und des Krieges (Mo) gewidmet. Im Inneren verströmen große Räucherspiralen Duft und weichzeichnen das Licht. Dunkle Holzbalken, rote Säulen und alte Tafeln erinnern an Handwerk des 19. Jahrhunderts. Besucher kommen zum Innehalten, für Opfergaben und um eine lebendige Tradition zu erleben, die das Viertel bis heute prägt."
+        },
+        "category": "Culture",
+        "district": "Sheung Wan",
+        "transport": "MTR Sheung Wan Exit A2; Tram to Hollywood Rd",
+        "latitude": 22.2837,
+        "longitude": 114.151,
+        "photos": ["man_mo_1.jpg", "man_mo_2.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Tim Ho Wan (Sham Shui Po)",
+          "zh": "添好運（深水埗）",
+          "es": "Tim Ho Wan (Sham Shui Po)",
+          "fr": "Tim Ho Wan (Sham Shui Po)",
+          "de": "Tim Ho Wan (Sham Shui Po)"
+        },
+        "summary": {
+          "en": "Tim Ho Wan’s Sham Shui Po branch delivers classic dim sum in a no‑frills, always‑busy setting. The baked BBQ pork buns—crisp on the outside, airy within, and filled with sweet‑savory char siu—are the signature, but steamed dumplings, rice rolls, and congee keep locals returning. Expect a queue at peak hours; the reward is honest flavors, brisk service, and a taste of everyday Hong Kong dining culture.",
+          "zh": "深水埗分店的添好運以樸實而熱鬧的氣氛呈現經典點心。招牌焗叉燒包外脆內鬆，甜鹹交織；蒸點、腸粉與粥品亦深受街坊喜愛。尖峰時段常需排隊，但實在滋味與俐落服務，正是香港日常飲食文化的縮影。",
+          "es": "La sucursal de Tim Ho Wan en Sham Shui Po ofrece dim sum clásico en un ambiente sencillo y siempre concurrido. Los bollos de cerdo asado al horno—crujientes por fuera, esponjosos por dentro y con relleno dulce‑salado—son la estrella, pero los dumplings al vapor, los rollos de arroz y el congee atraen a los locales una y otra vez. Suele haber fila en horas punta; la recompensa son sabores genuinos, servicio ágil y una muestra de la cultura gastronómica cotidiana de Hong Kong.",
+          "fr": "L’adresse Tim Ho Wan de Sham Shui Po sert des dim sum classiques dans un cadre simple et constamment animé. Les brioches au porc BBQ—croquantes dehors, aérées dedans, au cœur sucré‑salé—sont la spécialité, tandis que raviolis vapeur, rouleaux de riz et congee fidélisent les habitués. Il faut souvent patienter aux heures de pointe, mais l’on y retrouve des saveurs sincères, un service rapide et un aperçu de la culture culinaire quotidienne de Hong Kong.",
+          "de": "Die Filiale von Tim Ho Wan in Sham Shui Po serviert klassische Dim Sum in einfachem, stets belebtem Ambiente. Die gebackenen BBQ‑Schweinebrötchen—außen knusprig, innen luftig und mit süß‑würziger Füllung—sind das Aushängeschild, doch auch gedämpfte Teigtaschen, Reispapierrollen und Congee ziehen Stammgäste an. Zu Stoßzeiten ist Warten üblich; dafür gibt es ehrliche Aromen, flottes Service und ein Stück Hongkonger Alltagsküche."
+        },
+        "category": "Food",
+        "district": "Sham Shui Po",
+        "transport": "MTR Sham Shui Po Exit B2; Walk 3 min",
+        "latitude": 22.33,
+        "longitude": 114.159,
+        "photos": ["tim_ho_wan.jpg"],
+        "rating": 4.5
+      },
+      {
+        "name": {
+          "en": "Ngong Ping 360 & Tian Tan Buddha",
+          "zh": "昂坪纜車與天壇大佛",
+          "es": "Ngong Ping 360 y Buda Tian Tan",
+          "fr": "Ngong Ping 360 et Bouddha Tian Tan",
+          "de": "Ngong Ping 360 & Tian-Tan-Buddha"
+        },
+        "summary": {
+          "en": "Ride the Ngong Ping 360 cable car over bays and lush peaks to reach the Tian Tan Buddha, a colossal bronze statue sitting serenely above Po Lin Monastery. The village offers shops and tea houses, while nearby trails lead to quiet viewpoints and the Wisdom Path’s wooden steles.",
+          "zh": "乘坐昂坪纜車越過海灣與青蔥山巒，抵達寶蓮禪寺旁的天壇大佛——巨大的銅像安坐山巔。昂坪市集有商店與茶館，附近小徑通往靜謐觀景點與木柱排布的心經簡林。",
+          "es": "Toma el teleférico Ngong Ping 360 sobre bahías y montañas hasta el Buda Tian Tan, una colosal estatua de bronce junto al Monasterio Po Lin. La aldea ofrece tiendas y casas de té; senderos cercanos llevan a miradores tranquilos y al Camino de la Sabiduría.",
+          "fr": "Empruntez le téléphérique Ngong Ping 360 au‑dessus des baies et des sommets verdoyants pour rejoindre le Bouddha Tian Tan, une colossale statue de bronze près du monastère Po Lin. Boutiques et maisons de thé au village; sentiers vers des points de vue calmes et le Chemin de la Sagesse.",
+          "de": "Mit der Seilbahn Ngong Ping 360 schwebt man über Buchten und grüne Gipfel zum Tian‑Tan‑Buddha beim Po‑Lin‑Kloster. Das Dorf bietet Läden und Teehäuser; nahe Wege führen zu ruhigen Aussichtspunkten und dem Wisdom Path."
+        },
+        "category": "Landmark",
+        "district": "Islands",
+        "transport": "MTR Tung Chung Exit B; Ngong Ping 360",
+        "latitude": 22.2543,
+        "longitude": 113.9071,
+        "photos": ["np360_1.jpg", "tian_tan_buddha.jpg"],
+        "rating": 4.7
+      },
+      {
+        "name": {
+          "en": "Star Ferry",
+          "zh": "天星小輪",
+          "es": "Star Ferry",
+          "fr": "Star Ferry",
+          "de": "Star Ferry"
+        },
+        "summary": {
+          "en": "The Star Ferry shuttles between Hong Kong Island and Kowloon with postcard views of Victoria Harbour. The short voyage is breezy, nostalgic, and remarkably affordable—best at golden hour when the skyline glows and the water mirrors the city lights.",
+          "zh": "天星小輪往返港島與九龍，維多利亞港美景盡收眼底。航程短暫卻充滿懷舊氣息且非常親民，黃金時段最迷人，天際線與水面交相輝映.",
+          "es": "El Star Ferry conecta la isla de Hong Kong con Kowloon ofreciendo vistas de postal del puerto. El trayecto es breve, nostálgico y económico; lo mejor es al atardecer cuando la ciudad brilla sobre el agua.",
+          "fr": "Le Star Ferry relie l’île de Hong Kong à Kowloon avec des vues de carte postale sur le port. Traversée courte, nostalgique et très abordable—magique à l’heure dorée.",
+          "de": "Die Star Ferry pendelt zwischen Hong Kong Island und Kowloon und bietet Postkartenblicke auf den Hafen. Kurz, nostalgisch und preiswert—besonders schön zur Goldenen Stunde."
+        },
+        "category": "Landmark",
+        "district": "Central and Western",
+        "transport": "Central Pier 7; Tsim Sha Tsui Pier",
+        "latitude": 22.287,
+        "longitude": 114.1638,
+        "photos": ["star_ferry_1.jpg"],
+        "rating": 4.6
+      },
+      {
+        "name": {
+          "en": "Mong Kok Street Food Walk",
+          "zh": "旺角街頭小食巡禮",
+          "es": "Ruta de comida callejera en Mong Kok",
+          "fr": "Parcours street food à Mong Kok",
+          "de": "Streetfood‑Tour Mong Kok"
+        },
+        "summary": {
+          "en": "Skewer stands, egg waffles, curry fish balls, and sweet tofu pudding line Mong Kok’s neon streets. It’s a snack‑by‑snack exploration of everyday flavors, with crowds, energy, and late‑night openings.",
+          "zh": "旺角街頭滿是串燒、雞蛋仔、咖喱魚蛋與豆花等小吃。邊走邊吃最能品味日常滋味，熱鬧人潮與夜間營業更添氣氛.",
+          "es": "Brochetas, gofres de huevo, bolas de pescado al curry y douhua endulzan las calles de neón de Mong Kok. Un recorrido bocado a bocado con ambiente y vida nocturna.",
+          "fr": "Brochettes, gaufres aux œufs, boulettes de poisson au curry et tofu sucré jalonnent les rues néon de Mong Kok. Une exploration bouchée par bouchée des saveurs du quotidien.",
+          "de": "Spieße, Eierwaffeln, Curry‑Fischbällchen und süßer Tofu säumen die Neonstraßen von Mong Kok. Ein Happen‑für‑Happen‑Streifzug voller Energie bis spät in die Nacht."
+        },
+        "category": "Food",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Mong Kok Exit E2",
+        "latitude": 22.3193,
+        "longitude": 114.1694,
+        "photos": ["mongkok_food_1.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Tai O Fishing Village",
+          "zh": "大澳漁村",
+          "es": "Aldea pesquera de Tai O",
+          "fr": "Village de pêcheurs de Tai O",
+          "de": "Fischerdorf Tai O"
+        },
+        "summary": {
+          "en": "Stilt houses, salted‑fish stalls, and quiet waterways give Tai O a time‑capsule charm. Take a boat ride to spot pink dolphins, wander lanes scented with shrimp paste, and watch sunset gild the wooden homes.",
+          "zh": "大澳以棚屋、鹹魚檔與縱橫水道保留昔日風貌。可搭船尋找中華白海豚，穿梭蝦醬飄香的小巷，傍晚看日光染金木屋.",
+          "es": "Casas sobre pilotes, puestos de pescado salado y canales tranquilos dan a Tai O un aire detenido en el tiempo. Paseo en barco para ver delfines rosados y atardeceres dorados sobre las casas de madera.",
+          "fr": "Maisons sur pilotis, étals de poisson salé et canaux paisibles confèrent à Tai O un charme d’antan. Balade en bateau pour apercevoir les dauphins roses et admirer le coucher de soleil.",
+          "de": "Pfahlbauten, gesalzener Fisch und stille Wasserwege verleihen Tai O nostalgischen Charme. Bootstour mit Chance auf rosa Delfine und goldene Sonnenuntergänge über Holzhäusern."
+        },
+        "category": "Culture",
+        "district": "Islands",
+        "transport": "Bus 11 from Tung Chung; Ferry to Tai O",
+        "latitude": 22.255,
+        "longitude": 113.8633,
+        "photos": ["tai_o_1.jpg", "tai_o_sunset.jpg"],
+        "rating": 4.5
+      },
+      {
+        "name": {
+          "en": "PMQ",
+          "zh": "元創方",
+          "es": "PMQ",
+          "fr": "PMQ",
+          "de": "PMQ"
+        },
+        "summary": {
+          "en": "A former police married quarters turned creative hub, PMQ hosts local designers, rotating exhibitions, and weekend markets. The courtyards and stairwells reveal adaptive reuse done with style.",
+          "zh": "由已婚警察宿舍活化而成的設計文化聚點，聚集本地品牌、展覽與周末市集，庭院與樓梯間處處可見活化巧思.",
+          "es": "Antiguos cuarteles policiales convertidos en centro creativo con diseñadores locales, exposiciones y mercados de fin de semana.",
+          "fr": "Anciens logements de police reconvertis en pôle créatif avec designers locaux, expositions et marchés.",
+          "de": "Ehemalige Polizeidienstwohnungen als Kreativzentrum mit lokalen Designern, Ausstellungen und Wochenendmärkten."
+        },
+        "category": "Shopping",
+        "district": "Central and Western",
+        "transport": "MTR Sheung Wan/Central; Walk 8–10 min",
+        "latitude": 22.2832,
+        "longitude": 114.1519,
+        "photos": ["pmq_1.jpg"],
+        "rating": 4.2
+      },
+      {
+        "name": {
+          "en": "Chi Lin Nunnery & Nan Lian Garden",
+          "zh": "志蓮淨苑與南蓮園池",
+          "es": "Monasterio Chi Lin y Jardín Nan Lian",
+          "fr": "Couvent Chi Lin et jardin Nan Lian",
+          "de": "Chi‑Lin‑Nonnenkloster & Nan‑Lian‑Garten"
+        },
+        "summary": {
+          "en": "Timber‑frame halls, lotus ponds, and perfectly raked landscapes create a pocket of Tang‑style serenity in the city. Wooden pavilions frame mountain backdrops, best enjoyed on a slow morning stroll.",
+          "zh": "唐式木構殿堂、荷花池與匠心園景在城中營造一隅清寧。木亭與遠山相映，清晨慢行最宜.",
+          "es": "Salas de madera, estanques de loto y paisajes cuidados traen serenidad de estilo Tang al corazón urbano.",
+          "fr": "Salles en charpente bois, bassins de lotus et paysages soignés offrent une sérénité d’inspiration Tang.",
+          "de": "Holzhallen, Lotusteiche und sorgfältige Gärten schaffen Tang‑Stil‑Ruhe mitten in der Stadt."
+        },
+        "category": "Culture",
+        "district": "Wong Tai Sin",
+        "transport": "MTR Diamond Hill Exit C2",
+        "latitude": 22.3523,
+        "longitude": 114.2036,
+        "photos": ["nan_lian_1.jpg", "chi_lin_1.jpg"],
+        "rating": 4.7
+      },
+      {
+        "name": {
+          "en": "Dragon’s Back Hike",
+          "zh": "龍脊行山徑",
+          "es": "Sendero Dragon’s Back",
+          "fr": "Randonnée Dragon’s Back",
+          "de": "Wanderweg Dragon’s Back"
+        },
+        "summary": {
+          "en": "Hong Kong’s most popular ridge hike undulates above Shek O and Tai Long Wan, with ocean breezes and sweeping coastal views. The trail is accessible yet scenic, ideal for half‑day outings.",
+          "zh": "最受歡迎的山脊路線，俯瞰石澳與大浪灣，海風拂面，景觀開闊。路況親民，適合半日行程.",
+          "es": "La cresta más popular ofrece vistas costeras sobre Shek O y Tai Long Wan; accesible y perfecta para medio día.",
+          "fr": "Crête très prisée dominant Shek O et Tai Long Wan, accessible et panoramique pour une demi‑journée.",
+          "de": "Beliebter Gratweg mit Küstenblick über Shek O und Tai Long Wan; zugänglich und ideal für einen halben Tag."
+        },
+        "category": "Landmark",
+        "district": "Southern",
+        "transport": "Bus to To Tei Wan (Shek O Rd)",
+        "latitude": 22.2379,
+        "longitude": 114.2467,
+        "photos": ["dragons_back_1.jpg"],
+        "rating": 4.6
+      },
+      {
+        "name": {
+          "en": "Sai Kung Seafood Promenade",
+          "zh": "西貢海鮮長廊",
+          "es": "Paseo marítimo de mariscos en Sai Kung",
+          "fr": "Promenade des fruits de mer à Sai Kung",
+          "de": "Sai‑Kung‑Meeresfrüchte‑Promenade"
+        },
+        "summary": {
+          "en": "Fishermen sell live catch from bobbing boats while waterfront restaurants cook it to order. Stroll the pier, pick your seafood, and dine alfresco with breezes from Port Shelter.",
+          "zh": "沿岸小艇販賣新鮮漁獲，臨海餐廳現點現做。碼頭散步、選海鮮、迎海風露天用餐，是西貢的日常風景.",
+          "es": "Pescadores venden capturas vivas desde sus botes; los restaurantes frente al mar las preparan al momento. Paseo, elección y comida al aire libre.",
+          "fr": "Pêcheurs vendant leur prise depuis les bateaux; restaurants en bord de mer la cuisinent à la demande. Dîner au grand air face au port.",
+          "de": "Fischer verkaufen frischen Fang von Booten; Uferrestaurants kochen nach Wunsch. Pierbummel und Essen im Freien."
+        },
+        "category": "Food",
+        "district": "Sai Kung",
+        "transport": "Minibus 1/1A from Choi Hung; Bus 92",
+        "latitude": 22.3834,
+        "longitude": 114.2708,
+        "photos": ["saikung_seafood_1.jpg", "saikung_seafood_2.jpg"],
+        "rating": 4.5
+      },
+      {
+        "name": {
+          "en": "Tai Kwun",
+          "zh": "大館",
+          "es": "Tai Kwun",
+          "fr": "Tai Kwun",
+          "de": "Tai Kwun"
+        },
+        "summary": {
+          "en": "A meticulously restored heritage site that once housed the Central Police Station, Tai Kwun blends galleries, performance spaces, restaurants, and courtyards into a lively cultural campus.",
+          "zh": "由前中區警署活化而成，古蹟修復細緻，匯聚展覽、表演空間、餐廳與庭院，成就熱鬧的文化場域.",
+          "es": "Antiguo cuartel policial restaurado que hoy combina galerías, espectáculos, restaurantes y patios en un campus cultural.",
+          "fr": "Ancien commissariat restauré réunissant galeries, spectacles, restaurants et cours dans un campus culturel.",
+          "de": "Sorgfältig restauriertes Erbe: das frühere Zentrale Polizeirevier als lebendiger Kulturkomplex mit Galerien und Gastronomie."
+        },
+        "category": "Culture",
+        "district": "Central and Western",
+        "transport": "MTR Central Exit D1; Walk 10 min",
+        "latitude": 22.2814,
+        "longitude": 114.1546,
+        "photos": ["taikwun_1.jpg"],
+        "rating": 4.6
+      },
+      {
+        "name": {
+          "en": "West Kowloon Cultural District",
+          "zh": "西九文化區",
+          "es": "Distrito Cultural de West Kowloon",
+          "fr": "West Kowloon Cultural District",
+          "de": "West Kowloon Cultural District"
+        },
+        "summary": {
+          "en": "Waterfront lawns, museums, and performance venues stretch along Victoria Harbour. Picnic on the Art Park grass, catch a show, or visit M+ for contemporary visual culture.",
+          "zh": "臨海草地、博物館與表演場館綿延海濱。可在藝術公園野餐、看演出，或到M+探索當代視覺文化.",
+          "es": "Céspedes frente al mar, museos y teatros a orillas del puerto. Picnic, espectáculos y el museo M+ de cultura visual.",
+          "fr": "Pelouses en bord de mer, musées et salles de spectacle au fil du port. Pique‑nique, spectacles et visite de M+.",
+          "de": "Uferwiesen, Museen und Bühnen entlang des Hafens. Picknick im Art Park oder ein Besuch im M+."
+        },
+        "category": "Landmark",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Kowloon Station; Austin Station",
+        "latitude": 22.3046,
+        "longitude": 114.159,
+        "photos": ["wkcd_1.jpg", "wkcd_2.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Stanley Market & Promenade",
+          "zh": "赤柱市集與海濱長廊",
+          "es": "Mercado y paseo marítimo de Stanley",
+          "fr": "Marché et promenade de Stanley",
+          "de": "Stanley‑Markt & Uferpromenade"
+        },
+        "summary": {
+          "en": "Beachy vibes, market lanes, and waterside pubs define Stanley’s relaxed pace. Browse souvenirs, then stroll the promenade to Murray House and Blake Pier.",
+          "zh": "赤柱以沙灘氛圍、市集小巷與臨海酒吧見稱。買手信後沿長廊漫步至美利樓與卜公碼頭.",
+          "es": "Ambiente playero, callejones de mercado y bares junto al agua marcan el ritmo relajado de Stanley.",
+          "fr": "Ambiance balnéaire, ruelles de marché et pubs en bord d’eau pour une balade détendue à Stanley.",
+          "de": "Strandflair, Marktgassen und Uferkneipen prägen Stanleys entspanntes Tempo."
+        },
+        "category": "Shopping",
+        "district": "Southern",
+        "transport": "Bus 6/6X/260 from Central",
+        "latitude": 22.2199,
+        "longitude": 114.2126,
+        "photos": ["stanley_1.jpg", "stanley_2.jpg"],
+        "rating": 4.2
+      },
+      {
+        "name": {
+          "en": "Cheung Chau Island Day Trip",
+          "zh": "長洲一日遊",
+          "es": "Excursión a la isla de Cheung Chau",
+          "fr": "Excursion à l’île de Cheung Chau",
+          "de": "Tagesausflug Cheung Chau"
+        },
+        "summary": {
+          "en": "A short ferry ride leads to temple courtyards, beach coves, and streets lined with bakeries selling signature mango mochi. Rent a bike and circle the island at an easy pace.",
+          "zh": "乘船即達寺廟天井、幽靜海灣與滿街甜品店的長洲。租輛單車悠遊繞島，嘗芒果糯米糍等地道小吃.",
+          "es": "En ferry corto llegarás a templos, calas y panaderías con mochi de mango. Alquila una bici y recorre la isla sin prisa.",
+          "fr": "À quelques minutes en ferry: temples, criques et pâtisseries au mochi de mangue. Louez un vélo pour faire le tour.",
+          "de": "Kurze Fährfahrt zu Tempelhöfen, Buchten und Bäckereien mit Mangomochi. Mit dem Rad gemütlich um die Insel."
+        },
+        "category": "Landmark",
+        "district": "Islands",
+        "transport": "Ferry from Central Pier 5",
+        "latitude": 22.209,
+        "longitude": 114.028,
+        "photos": ["cheung_chau_1.jpg", "cheung_chau_2.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Ten Thousand Buddhas Monastery",
+          "zh": "萬佛寺",
+          "es": "Monasterio de los Diez Mil Budas",
+          "fr": "Monastère des Dix Mille Bouddhas",
+          "de": "Zehntausend‑Buddhas‑Kloster"
+        },
+        "summary": {
+          "en": "Climb a hillside path flanked by golden buddha statues to a terraced monastery complex with sweeping views over Sha Tin. Quiet, photogenic, and slightly off the main tourist track.",
+          "zh": "沿山道兩旁金佛登高，至層層平台的寺院，俯瞰沙田風景。清幽而具拍攝魅力，略離主要人潮.",
+          "es": "Sube por un sendero con estatuas doradas hasta un complejo con vistas a Sha Tin. Tranquilo y muy fotogénico.",
+          "fr": "Chemin de colline bordé de bouddhas dorés menant à un monastère en terrasses avec vue sur Sha Tin.",
+          "de": "Ein Hügelpfad mit goldenen Buddhafiguren führt zu einem Terrassenkloster mit Blick über Sha Tin."
+        },
+        "category": "Culture",
+        "district": "Sha Tin",
+        "transport": "MTR Sha Tin Exit B; Walk 15–20 min",
+        "latitude": 22.3856,
+        "longitude": 114.19,
+        "photos": ["10000_buddhas_1.jpg"],
+        "rating": 4.5
+      },
+      {
+        "name": {
+          "en": "Golden Bauhinia Square",
+          "zh": "金紫荊廣場",
+          "es": "Plaza de la Bauhinia Dorada",
+          "fr": "Place de la Bauhinia d’Or",
+          "de": "Goldene‑Bauhinia‑Platz"
+        },
+        "summary": {
+          "en": "A ceremonial plaza famous for its giant gilded bauhinia sculpture and flag‑raising ceremonies, set beside the harbour and the Hong Kong Convention and Exhibition Centre.",
+          "zh": "以巨型鍍金紫荊雕塑與升旗儀式聞名，鄰近香港會議展覽中心與海濱.",
+          "es": "Plaza ceremonial con una gran bauhinia dorada y actos de izado de bandera, junto al puerto.",
+          "fr": "Place cérémonielle connue pour sa bauhinia dorée géante et les cérémonies de lever du drapeau.",
+          "de": "Zeremonieller Platz mit riesiger goldener Bauhinia und Flaggenzeremonie am Hafen."
+        },
+        "category": "Landmark",
+        "district": "Wan Chai",
+        "transport": "MTR Wan Chai Exit A5; Walk 10 min",
+        "latitude": 22.281,
+        "longitude": 114.1733,
+        "photos": ["bauhinia_square_1.jpg"],
+        "rating": 4.0
+      },
+      {
+        "name": {
+          "en": "Jade Market",
+          "zh": "玉器市場",
+          "es": "Mercado del Jade",
+          "fr": "Marché du jade",
+          "de": "Jademarkt"
+        },
+        "summary": {
+          "en": "Stalls piled with bangles, pendants, and carved trinkets invite browsing and bargaining. Learn to spot quality jade or pick an inexpensive keepsake.",
+          "zh": "滿檔手鐲、吊墜與小雕刻，逛與議價皆有趣。可學辨玉質，亦可挑選實惠紀念品.",
+          "es": "Puestos repletos de pulseras y colgantes para curiosear y regatear. Ideal para un recuerdo.",
+          "fr": "Étals de bracelets et pendentifs propices au lèche‑vitrine et au marchandage.",
+          "de": "Stände voller Armreifen und Anhänger laden zum Stöbern und Feilschen ein."
+        },
+        "category": "Shopping",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Yau Ma Tei Exit C; Walk 5 min",
+        "latitude": 22.3127,
+        "longitude": 114.1707,
+        "photos": ["jade_market_1.jpg"],
+        "rating": 3.9
+      },
+      {
+        "name": {
+          "en": "A Symphony of Lights",
+          "zh": "幻彩詠香江",
+          "es": "Sinfonía de Luces",
+          "fr": "A Symphony of Lights",
+          "de": "Symphony of Lights"
+        },
+        "summary": {
+          "en": "A nightly multimedia light show animates buildings on both sides of Victoria Harbour. Best viewed from the Tsim Sha Tsui Promenade or a harbor cruise.",
+          "zh": "每晚維港兩岸上演燈光匯演，尖沙咀海濱或遊船是最佳觀賞點.",
+          "es": "Espectáculo nocturno de luces en ambos lados del puerto. Mejor desde el paseo de Tsim Sha Tsui o en un crucero.",
+          "fr": "Spectacle nocturne de lumières animé des deux côtés du port, à voir depuis la promenade de Tsim Sha Tsui.",
+          "de": "Nächtliche Lichtshow beidseits des Hafens; am besten von der Tsim‑Sha‑Tsui‑Promenade."
+        },
+        "category": "Landmark",
+        "district": "Yau Tsim Mong",
+        "transport": "Tsim Sha Tsui Promenade",
+        "latitude": 22.2937,
+        "longitude": 114.1731,
+        "photos": ["sym_lights_1.jpg"],
+        "rating": 4.1
+      },
+      {
+        "name": {
+          "en": "Tai Lam Country Park (MacLehose Section 10)",
+          "zh": "大欖郊野公園（麥理浩徑十段）",
+          "es": "Parque Tai Lam (MacLehose Sección 10)",
+          "fr": "Parc de Tai Lam (MacLehose section 10)",
+          "de": "Tai‑Lam‑Landschaftspark (MacLehose Abschnitt 10)"
+        },
+        "summary": {
+          "en": "Forest trails, reservoirs, and undulating ridges make this New Territories stretch a favorite for hikers and trail runners seeking quieter paths.",
+          "zh": "林蔭步道、水塘與連綿山脊，是追求清靜的行山與越野跑愛好者之選.",
+          "es": "Bosques, embalses y crestas ondulantes atraen a senderistas que buscan tranquilidad.",
+          "fr": "Sentiers forestiers, réservoirs et crêtes ondoyantes pour des randonnées plus paisibles.",
+          "de": "Waldpfade, Stauseen und Hügelkämme—ruhige Alternative für Wanderer und Trailrunner."
+        },
+        "category": "Landmark",
+        "district": "Yuen Long",
+        "transport": "Bus to Route Twisk; Trailheads signed",
+        "latitude": 22.4079,
+        "longitude": 114.1003,
+        "photos": ["tailam_1.jpg"],
+        "rating": 4.3
+      },
+      {
+        "name": {
+          "en": "Flower Market & Yuen Po Street Bird Garden",
+          "zh": "花墟與園圃街雀鳥花園",
+          "es": "Mercado de Flores y Jardín de Pájaros",
+          "fr": "Marché aux fleurs et jardin des oiseaux",
+          "de": "Blumenmarkt & Vogelgarten"
+        },
+        "summary": {
+          "en": "A fragrant avenue of florists opens onto a classical Chinese‑style bird garden where songbirds, bamboo cages, and bonsai set a gentle pace.",
+          "zh": "滿街花店芬芳四溢，轉入中式雀鳥花園，鳴禽、竹籠與盆景自成閒適節奏.",
+          "es": "Avenida de floristas perfumada y un jardín de pájaros de estilo clásico con canto y bambú.",
+          "fr": "Allée de fleuristes parfumée menant à un jardin des oiseaux d’inspiration chinoise.",
+          "de": "Duftende Gasse der Floristen und ein klassischer Vogelgarten mit Singvögeln und Bambuskäfigen."
+        },
+        "category": "Shopping",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Prince Edward Exit B1",
+        "latitude": 22.3246,
+        "longitude": 114.1724,
+        "photos": ["flower_market_1.jpg", "bird_garden_1.jpg"],
+        "rating": 4.3
+      },
+      {
+        "name": {
+          "en": "Hong Kong Museum of History",
+          "zh": "香港歷史博物館",
+          "es": "Museo de Historia de Hong Kong",
+          "fr": "Musée d’Histoire de Hong Kong",
+          "de": "Hongkong‑Museum für Geschichte"
+        },
+        "summary": {
+          "en": "An engaging journey through Hong Kong’s natural history, folk culture, and modern development, with immersive dioramas popular with families.",
+          "zh": "從自然、民俗到現代發展的香港變遷，一次看懂；沉浸式展區深受親子歡迎.",
+          "es": "Recorrido por la historia natural, cultura popular y desarrollo moderno de Hong Kong con dioramas inmersivos.",
+          "fr": "Parcours captivant de l’histoire naturelle, des traditions et du développement moderne, avec dioramas immersifs.",
+          "de": "Anschaulicher Rundgang durch Natur, Volkskultur und Moderne mit beliebten Dioramen."
+        },
+        "category": "Culture",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR East Tsim Sha Tsui; Jordan",
+        "latitude": 22.3007,
+        "longitude": 114.1779,
+        "photos": ["hk_history_museum_1.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Lan Kwai Fong",
+          "zh": "蘭桂坊",
+          "es": "Lan Kwai Fong",
+          "fr": "Lan Kwai Fong",
+          "de": "Lan Kwai Fong"
+        },
+        "summary": {
+          "en": "A tight cluster of bars, clubs, and late‑night eateries that spills onto the slopes above Central. Weekends are loud, lively, and social.",
+          "zh": "中環斜坡上的酒吧與餐館密集區，夜深愈熱鬧，週末尤甚.",
+          "es": "Zona de bares y restaurantes en las laderas de Central; fines de semana intensos y festivos.",
+          "fr": "Grappes de bars et restaurants sur les pentes de Central, très animé le week‑end.",
+          "de": "Kompaktes Nachtviertel oberhalb von Central—laut, lebendig, gesellig."
+        },
+        "category": "Food",
+        "district": "Central and Western",
+        "transport": "MTR Central Exit D2; Mid‑Levels Escalator",
+        "latitude": 22.281,
+        "longitude": 114.1553,
+        "photos": ["lkf_1.jpg"],
+        "rating": 4.0
+      },
+      {
+        "name": {
+          "en": "Sham Shui Po Fabric and Gadget Lanes",
+          "zh": "深水埗布行與電子小物街",
+          "es": "Calles de telas y gadgets en Sham Shui Po",
+          "fr": "Ruelles des tissus et gadgets à Sham Shui Po",
+          "de": "Stoff‑ und Gadget‑Gassen in Sham Shui Po"
+        },
+        "summary": {
+          "en": "Find textiles, zippers, buttons, LEDs, and maker parts at bargain prices. The neighborhood’s honest hustle and street snacks add character.",
+          "zh": "布料、拉鍊、鈕扣與各式電子零件一應俱全，價廉物美；街頭小吃與人情味更添特色.",
+          "es": "Textiles, cremalleras y componentes para makers a buen precio, con ambiente auténtico de barrio.",
+          "fr": "Tissus, fermetures et composants pour bricoleurs à petits prix, dans une ambiance de quartier.",
+          "de": "Textilien, Reißverschlüsse und Maker‑Teile günstig—plus ehrliches Viertelsflair und Snacks."
+        },
+        "category": "Shopping",
+        "district": "Sham Shui Po",
+        "transport": "MTR Sham Shui Po Exit C2/E2",
+        "latitude": 22.3307,
+        "longitude": 114.1596,
+        "photos": ["ssp_fabric_1.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Noah’s Ark & Park Island Promenade",
+          "zh": "挪亞方舟與馬灣海濱長廊",
+          "es": "Arca de Noé y paseo de Park Island",
+          "fr": "Arche de Noé et promenade de Park Island",
+          "de": "Noahs Arche & Park‑Island‑Promenade"
+        },
+        "summary": {
+          "en": "A family‑friendly waterfront with a life‑size ark attraction, beaches, and sunset views beneath the Tsing Ma Bridge.",
+          "zh": "親子友善海濱，等比例挪亞方舟、沙灘與青馬大橋夕照相映成趣.",
+          "es": "Zona costera familiar con arca a tamaño real, playas y atardeceres bajo el puente Tsing Ma.",
+          "fr": "Bord de mer familial avec arche grandeur nature, plages et couchers de soleil sous le pont Tsing Ma.",
+          "de": "Familienfreundliche Uferzone mit Arche‑Attraktion, Stränden und Sonnenuntergängen am Tsing‑Ma‑Brücke."
+        },
+        "category": "Landmark",
+        "district": "Tsuen Wan",
+        "transport": "Bus to Park Island (Ma Wan)",
+        "latitude": 22.3496,
+        "longitude": 114.0668,
+        "photos": ["noahs_ark_1.jpg"],
+        "rating": 3.9
+      },
+      {
+        "name": {
+          "en": "Lok Cha Tea House (Hong Kong Park)",
+          "zh": "駱克茶室（香港公園）",
+          "es": "Casa de té Lok Cha (Parque de Hong Kong)",
+          "fr": "Maison de thé Lok Cha (Hong Kong Park)",
+          "de": "Lok Cha Teestube (Hong Kong Park)"
+        },
+        "summary": {
+          "en": "Taste artisanal Chinese teas and vegetarian dim sum in a calm gallery setting beside koi ponds and tropical greenery of Hong Kong Park.",
+          "zh": "於香港公園綠意與錦鯉池畔，在雅緻空間品嚐手工中國茶與素點心.",
+          "es": "Tés chinos artesanales y dim sum vegetariano en un entorno sereno del Parque de Hong Kong.",
+          "fr": "Dégustation de thés chinois artisanaux et dim sum végétariens dans le cadre serein du parc.",
+          "de": "Handwerkliche chinesische Tees und vegetarisches Dim Sum in ruhiger Galerie neben Teichen."
+        },
+        "category": "Food",
+        "district": "Central and Western",
+        "transport": "MTR Admiralty Exit C1; Walk 8 min",
+        "latitude": 22.2765,
+        "longitude": 114.1652,
+        "photos": ["lok_cha_1.jpg", "lok_cha_2.jpg"],
+        "rating": 4.4
+      },
+      {
+        "name": {
+          "en": "Sai Wan Swimming Shed",
+          "zh": "西環泳棚",
+          "es": "Cobertizo de baño de Sai Wan",
+          "fr": "Cabane de bain de Sai Wan",
+          "de": "Sai‑Wan‑Badehaus"
+        },
+        "summary": {
+          "en": "A weathered pier and changing shed set against rocky shores—popular for moody seascapes, sunset photos, and a salty breeze away from downtown.",
+          "zh": "舊木棧與更衣棚面向礁岸與海面，是拍攝日落與海景的熱門點，離鬧市不遠卻鹹風滿面.",
+          "es": "Pequeño muelle y caseta junto a la costa rocosa; famoso para fotos al atardecer con brisa marina.",
+          "fr": "Petit ponton et cabane face aux rochers, très prisés pour les couchers de soleil et l’air salin.",
+          "de": "Verwitterter Steg und Hütte an Felsen—beliebt für stimmungsvolle Sonnenuntergänge und Meeresbrise."
+        },
+        "category": "Landmark",
+        "district": "Central and Western",
+        "transport": "Bus/Tram to Kennedy Town; Walk 10–15 min",
+        "latitude": 22.2869,
+        "longitude": 114.118,
+        "photos": ["sai_wan_shed_1.jpg"],
+        "rating": 4.2
+      },
+      {
+        "name": {
+          "en": "Kowloon Walled City Park",
+          "zh": "九龍城寨公園",
+          "es": "Parque de la Ciudad Amurallada de Kowloon",
+          "fr": "Parc de la Cité murée de Kowloon",
+          "de": "Park der ummauerten Stadt Kowloon"
+        },
+        "summary": {
+          "en": "A tranquil garden stands where the dense, notorious Walled City once rose. Heritage pavilions, photo displays, and stone gates retell a unique urban history.",
+          "zh": "昔日密集而聞名的城寨原址現為靜謐園林，以古亭、展板與石門重述獨特的城市歷史.",
+          "es": "Jardín sereno en el antiguo enclave de la Ciudad Amurallada, con pabellones y exhibiciones históricas.",
+          "fr": "Jardin paisible sur l’ancien site de la Cité murée, avec pavillons et panneaux d’histoire.",
+          "de": "Ruhiger Garten am Ort der einstigen Stadt; Pavillons und Tafeln erzählen die Geschichte."
+        },
+        "category": "Culture",
+        "district": "Kowloon City",
+        "transport": "Bus to Carpenter Rd; Sung Wong Toi Station",
+        "latitude": 22.3301,
+        "longitude": 114.1914,
+        "photos": ["walled_city_park_1.jpg"],
+        "rating": 4.5
+      },
+      {
+        "name": {
+          "en": "Tsz Shan Monastery",
+          "zh": "慈山寺",
+          "es": "Monasterio Tsz Shan",
+          "fr": "Monastère Tsz Shan",
+          "de": "Tsz‑Shan‑Kloster"
+        },
+        "summary": {
+          "en": "A hilltop Buddhist monastery with a towering Guanyin statue, reflecting pools, and retreat‑like quiet. Advance registration is recommended.",
+          "zh": "山腰佛寺，巨型觀音聖像與水池相映，氛圍清幽，建議預約入場.",
+          "es": "Monasterio budista en la ladera con gran estatua de Guanyin y estanques reflectantes. Requiere registro previo.",
+          "fr": "Monastère bouddhiste sur les hauteurs, statue monumentale de Guanyin et bassins réfléchissants. Réservation conseillée.",
+          "de": "Buddhistisches Kloster am Hang mit hoher Guanyin‑Statue und Ruhe wie im Retreat. Voranmeldung empfohlen."
+        },
+        "category": "Culture",
+        "district": "Tai Po",
+        "transport": "Bus/Minibus from Tai Po Market; Registration",
+        "latitude": 22.4865,
+        "longitude": 114.2007,
+        "photos": ["tsz_shan_1.jpg"],
+        "rating": 4.7
+      },
+      {
+        "name": {
+          "en": "Victoria Park",
+          "zh": "維多利亞公園",
+          "es": "Parque Victoria",
+          "fr": "Parc Victoria",
+          "de": "Victoria Park"
+        },
+        "summary": {
+          "en": "Causeway Bay’s biggest green space hosts morning tai chi, weekend fairs, and lantern displays during Mid‑Autumn. Paths and lawns offer a breather from the shopping bustle.",
+          "zh": "銅鑼灣最大綠地，晨運太極、週末市集與中秋花燈皆熱鬧。園徑與草地為購物區帶來一口新鮮空氣.",
+          "es": "Gran parque en Causeway Bay con tai chi matutino, ferias y faroles de Medio Otoño.",
+          "fr": "Grand parc de Causeway Bay avec tai‑chi matinal, foires et lanternes de la mi‑automne.",
+          "de": "Grünfläche in Causeway Bay mit morgendlichem Tai‑Chi, Märkten und Laternenfesten."
+        },
+        "category": "Landmark",
+        "district": "Wan Chai",
+        "transport": "MTR Causeway Bay Exit E",
+        "latitude": 22.2797,
+        "longitude": 114.1919,
+        "photos": ["victoria_park_1.jpg"],
+        "rating": 4.2
+      },
+      {
+        "name": {
+          "en": "Hong Kong Heritage Museum",
+          "zh": "香港文化博物館",
+          "es": "Museo del Patrimonio de Hong Kong",
+          "fr": "Musée du Patrimoine de Hong Kong",
+          "de": "Hongkong‑Heritage‑Museum"
+        },
+        "summary": {
+          "en": "From Cantonese opera to comics and design, this museum explores local creativity and culture with spacious galleries by the Shing Mun River.",
+          "zh": "從粵劇、漫畫到設計，沿城門河的寬敞展廳細述本地創意與文化.",
+          "es": "Del canto de ópera cantonesa al cómic y el diseño, celebra la creatividad local junto al río.",
+          "fr": "De l’opéra cantonais à la BD et au design, un panorama de la créativité locale au bord de la rivière.",
+          "de": "Von Kantonesischer Oper bis Comics und Design—weite Galerien am Fluss."
+        },
+        "category": "Culture",
+        "district": "Sha Tin",
+        "transport": "MTR Che Kung Temple Exit A",
+        "latitude": 22.3777,
+        "longitude": 114.1866,
+        "photos": ["heritage_museum_1.jpg"],
+        "rating": 4.3
+      },
+      {
+        "name": {
+          "en": "Yuen Po Street Coffee Alley",
+          "zh": "園圃街咖啡小巷",
+          "es": "Callejón del café en Yuen Po Street",
+          "fr": "Ruelle des cafés de Yuen Po",
+          "de": "Kaffee‑Gasse Yuen Po"
+        },
+        "summary": {
+          "en": "Third‑wave coffee stands tucked beside the Flower Market make for a fragrant pairing—espresso aromas meet fresh blooms.",
+          "zh": "花墟旁的精品咖啡小店，濃縮咖啡香與鮮花氣息交織成愉悅漫步.",
+          "es": "Cafeterías de tercera ola junto al Mercado de Flores: espresso y flores en un mismo paseo.",
+          "fr": "Petits bars à café de troisième vague près du marché aux fleurs: espresso et parfums floraux.",
+          "de": "Third‑Wave‑Cafés neben dem Blumenmarkt—Espressoduft trifft Blüten."
+        },
+        "category": "Food",
+        "district": "Yau Tsim Mong",
+        "transport": "MTR Prince Edward Exit B1",
+        "latitude": 22.3242,
+        "longitude": 114.173,
+        "photos": ["coffee_alley_1.jpg"],
+        "rating": 4.1
+      },
+      {
+      "name": {
+      "en": "Tai Hang Fire Dragon Lane & Oil Street Art",
+      "zh": "大坑火龍巷與油街藝術空間",
+      "es": "Calle del Dragón de Fuego de Tai Hang y Oil Street Art",
+      "fr": "Ruelle du Dragon de Feu de Tai Hang et Oil Street Art",
+      "de": "Tai‑Hang‑Feuerdrachen‑Gasse & Oil Street Art"
+      },
+      "summary": {
+      "en": "A cozy neighborhood famous for its Fire Dragon dance during Mid‑Autumn, now dotted with indie cafés and murals. Nearby, Oil Street Art Space hosts contemporary installations in a revitalized heritage compound.",
+      "zh": "以中秋火龍聞名的大坑社區，近年添上小店與街頭壁畫；相鄰的油街實現藝術空間，於活化建築中展出當代作品。",
+      "es": "Barrio íntimo célebre por la danza del Dragón de Fuego en Medio Otoño, hoy con cafés y murales. A pocos pasos, Oil Street Art Space exhibe instalaciones contemporáneas en un conjunto patrimonial.",
+      "fr": "Quartier intimiste célèbre pour la danse du Dragon de Feu à la mi‑automne, désormais parsemé de cafés et fresques. À côté, Oil Street Art Space présente des installations contemporaines dans un site patrimonial réhabilité.",
+      "de": "Gemütliches Viertel, berühmt für den Feuerdrachen zum Mittherbstfest; heute mit Indie‑Cafés und Murals. Gleich daneben zeigt das Oil Street Art Space zeitgenössische Installationen im revitalisierten Denkmalensemble."
+      },
+      "category": "Culture",
+      "district": "Wan Chai",
+      "transport": "MTR Fortress Hill Exit A; Walk 8–10 min",
+      "latitude": 22.2869,
+      "longitude": 114.1933,
+      "photos": ["tai_hang_fire_dragon_lane.jpg", "oil_street_art.jpg"],
+      "rating": 4.2
+      },
+      {
+      "name": {
+      "en": "Ap Lei Chau Waterfront Promenade",
+      "zh": "鴨脷洲海濱長廊",
+      "es": "Paseo marítimo de Ap Lei Chau",
+      "fr": "Promenade du front de mer d’Ap Lei Chau",
+      "de": "Ap‑Lei‑Chau‑Uferpromenade"
+      },
+      "summary": {
+      "en": "Old shipyards, sampans, and a breezy boardwalk face Aberdeen Harbour. Snack on fish balls, peek at floating homes, and watch sunset silhouette the masts.",
+      "zh": "臨望香港仔海港的老船塢與平底小船，海風拂面的海濱步道最宜黃昏散步；可嚐魚蛋小吃，觀賞水上人家。",
+      "es": "Astilleros antiguos y sampanes frente al puerto de Aberdeen, con un paseo ventilado ideal al atardecer. Prueba fish balls y observa casas flotantes.",
+      "fr": "Anciens chantiers navals et sampans face au port d’Aberdeen; agréable promenade au vent marin, surtout au coucher du soleil.",
+      "de": "Alte Werften, Sampans und eine luftige Promenade am Aberdeen Harbour. Streetfood probieren und Hausboote beobachten."
+      },
+      "category": "Landmark",
+      "district": "Southern",
+      "transport": "MTR South Island Line to Lei Tung Exit B",
+      "latitude": 22.2432,
+      "longitude": 114.1557,
+      "photos": ["ap_lei_chau_promenade.jpg"],
+      "rating": 4.1
+      },
+      {
+      "name": {
+      "en": "Shing Mun Reservoir Pineapple Dam Walk",
+      "zh": "城門水塘菠蘿壩步道",
+      "es": "Paseo de la Presa Pineapple en Shing Mun",
+      "fr": "Balade du barrage Pineapple (Shing Mun)",
+      "de": "Shing‑Mun‑Stausee Pineapple‑Dam‑Rundweg"
+      },
+      "summary": {
+      "en": "A gentle loop with monkeys, mirror‑calm waters, and wartime tunnels tucked in the woods. Weekdays are tranquil; carry snacks sealed from curious macaques.",
+      "zh": "輕鬆易走的環塘步道，沿途可見獼猴、如鏡水面與二戰遺跡隧道。平日清靜，零食務必密封以免猴子覬覦。",
+      "es": "Ruta sencilla con macacos, aguas en calma y túneles de guerra entre bosques. Entre semana es muy tranquila; lleva comida bien cerrada.",
+      "fr": "Boucle facile avec macaques, eaux calmes et tunnels de guerre nichés en forêt. Calme en semaine; gardez vos encas bien fermés.",
+      "de": "Leichter Rundweg mit Makaken, spiegelglattem Wasser und Kriegstunneln im Wald. Unter der Woche ruhig; Snacks gut verstauen."
+      },
+      "category": "Landmark",
+      "district": "Tsuen Wan",
+      "transport": "Minibus 82 from Tsuen Wan; Start at Pineapple Dam",
+      "latitude": 22.3823,
+      "longitude": 114.1399,
+      "photos": ["shing_mun_pineapple_dam.jpg"],
+      "rating": 4.4
+      },
+      {
+      "name": {
+      "en": "Peng Chau Slow Lane",
+      "zh": "坪洲慢活小島",
+      "es": "Isla tranquila de Peng Chau",
+      "fr": "Île paisible de Peng Chau",
+      "de": "Peng‑Chau‑Inselbummel"
+      },
+      "summary": {
+      "en": "A tiny island with car‑free lanes, sea‑view cafés, and the whimsical Leather Factory art space. Hike Finger Hill for panoramas, then browse upcycled crafts.",
+      "zh": "小巧離島，無車小巷、海景咖啡店與別具趣味的皮革廠藝術空間。登指頭山遠望，再逛升級再造成品小店。",
+      "es": "Pequeña isla sin coches con cafés frente al mar y el espacio artístico Leather Factory. Sube al Finger Hill para panoramas y compra artesanía reciclada.",
+      "fr": "Minuscule île sans voitures, cafés face à la mer et espace artistique Leather Factory. Montez au Finger Hill pour la vue puis flânez parmi l’art recyclé.",
+      "de": "Kleine autofreie Insel mit Meerblick‑Cafés und der kreativen Leather Factory. Finger Hill bietet weite Ausblicke; Upcycling‑Shops laden zum Stöbern ein."
+      },
+      "category": "Culture",
+      "district": "Islands",
+      "transport": "Ferry from Central Pier 6 to Peng Chau",
+      "latitude": 22.2849,
+      "longitude": 114.0386,
+      "photos": ["peng_chau_1.jpg", "peng_chau_leather_factory.jpg"],
+      "rating": 4.3
+      },
+      {
+      "name": {
+      "en": "Lai Chi Kok Park & Mei Foo Skate Plaza",
+      "zh": "荔枝角公園與美孚滑板廣場",
+      "es": "Parque Lai Chi Kok y plaza de skate de Mei Foo",
+      "fr": "Parc Lai Chi Kok et skate‑plaza de Mei Foo",
+      "de": "Lai‑Chi‑Kok‑Park & Mei‑Foo‑Skate‑Plaza"
+      },
+      "summary": {
+      "en": "A sprawling park with classical Chinese garden corners, jogging tracks, and one of the city’s best outdoor skate plazas—family‑friendly and local.",
+      "zh": "大型社區公園，含中式園景角落、慢跑徑與全港口碑佳的戶外滑板場，親子友善、在地氣息濃厚。",
+      "es": "Gran parque con rincones de jardín clásico, pistas de correr y una excelente plaza de skate al aire libre.",
+      "fr": "Vaste parc avec recoins de jardin classique, pistes de jogging et excellente skate‑plaza en plein air.",
+      "de": "Weitläufiger Park mit klassischem Gartenteil, Laufstrecken und top Außen‑Skateplaza—familienfreundlich und lokal."
+      },
+      "category": "Landmark",
+      "district": "Sham Shui Po",
+      "transport": "MTR Mei Foo Exit D; Walk 5–8 min",
+      "latitude": 22.3373,
+      "longitude": 114.1396,
+      "photos": ["laichikok_park.jpg", "mei_foo_skate.jpg"],
+      "rating": 4.2
+      },
+      {
+      "name": {
+      "en": "Shek O Village & Back Beach",
+      "zh": "石澳村與後灘",
+      "es": "Pueblo de Shek O y Back Beach",
+      "fr": "Village de Shek O et Back Beach",
+      "de": "Shek‑O‑Dorf & Hinterstrand"
+      },
+      "summary": {
+      "en": "Colorful lanes, laid‑back cafés, and a sheltered cove behind the main beach. Pair it with Dragon’s Back or spend a sun‑lazy afternoon by the rocks.",
+      "zh": "彩色小巷與慵懶咖啡店環繞，主灘後方的灣澳更顯寧靜。可與龍脊同遊，或在礁石旁消磨午後時光。",
+      "es": "Calles coloridas, cafés relajados y una cala resguardada tras la playa principal. Ideal tras caminar Dragon’s Back.",
+      "fr": "Ruelles colorées, cafés décontractés et crique abritée derrière la plage. Parfait après la randonnée de Dragon’s Back.",
+      "de": "Bunte Gassen, entspannte Cafés und eine geschützte Bucht hinter dem Hauptstrand. Gut mit Dragon’s Back kombinierbar."
+      },
+      "category": "Landmark",
+      "district": "Southern",
+      "transport": "Bus 9 from Shau Kei Wan; Walk 8 min",
+      "latitude": 22.2299,
+      "longitude": 114.2515,
+      "photos": ["shek_o_village.jpg", "shek_o_back_beach.jpg"],
+      "rating": 4.5
+      },
+      {
+      "name": {
+      "en": "Tai Po Old Market Food Stalls",
+      "zh": "大埔老墟街市小食",
+      "es": "Puestos de comida del Viejo Mercado de Tai Po",
+      "fr": "Echoppes du vieux marché de Tai Po",
+      "de": "Tai‑Po‑Altmarkt‑Streetfood"
+      },
+      "summary": {
+      "en": "Soy‑braised snacks, rice noodle rolls, and herbal teas served from classic hawker stalls. A tasty detour before biking the Tolo Harbour cycle track.",
+      "zh": "經典小販檔供應滷味、腸粉與涼茶，騎走吐露港單車徑前來一趟在地美味加油站。",
+      "es": "Bocados estofados en soja, cheung fun y tés de hierbas en puestos clásicos. Perfecto antes de pedalear por Tolo Harbour.",
+      "fr": "En‑cas braisés, cheung fun et tisanes aux stands traditionnels. Idéal avant la piste cyclable de Tolo Harbour.",
+      "de": "Soja‑geschmorte Snacks, Reispapierrollen und Kräutertee an klassischen Ständen—perfekt vor der Radtour am Tolo‑Harbour‑Radweg."
+      },
+      "category": "Food",
+      "district": "Tai Po",
+      "transport": "MTR Tai Po Market Exit A; Walk 6 min",
+      "latitude": 22.4493,
+      "longitude": 114.1662,
+      "photos": ["tai_po_old_market_food.jpg"],
+      "rating": 4.3
+      },
+      {
+      "name": {
+      "en": "Tap Mun (Grass Island)",
+      "zh": "塔門（草洲）",
+      "es": "Tap Mun (Isla de Hierba)",
+      "fr": "Tap Mun (île Grass)",
+      "de": "Tap Mun (Grass Island)"
+      },
+      "summary": {
+      "en": "Rolling meadows, grazing cattle, and sea‑cliff views make this offshore isle feel far from the city. Camp under bright stars or try sea urchin noodles at village shacks.",
+      "zh": "離岸小島草坡起伏、牛隻悠閒，臨海懸崖景致遠離塵囂。可在繁星下露營，或在村內小店品嚐紫菜海膽麵。",
+      "es": "Praderas ondulantes, vacas y acantilados marinos. Puedes acampar bajo un cielo estrellado o probar fideos con erizo en el poblado.",
+      "fr": "Prairies ondulantes, vaches et falaises marines; camping sous un ciel étoilé ou nouilles à l’oursin dans le hameau.",
+      "de": "Sanfte Wiesen, weidende Rinder und Meeresklippen—weit weg vom Stadttrubel. Campen unter Sternen oder Seeigel‑Nudeln probieren."
+      },
+      "category": "Landmark",
+      "district": "Sai Kung",
+      "transport": "Bus 94/96R to Wong Shek; Kaito to Tap Mun",
+      "latitude": 22.4719,
+      "longitude": 114.3723,
+      "photos": ["tap_mun_meadow.jpg", "tap_mun_cliff.jpg"],
+      "rating": 4.6
+      },
+      {
+      "name": {
+      "en": "Lamma Island Family Trail",
+      "zh": "南丫島家樂徑",
+      "es": "Senda familiar de la isla de Lamma",
+      "fr": "Sentier familial de l’île de Lamma",
+      "de": "Lamma‑Island‑Family‑Trail"
+      },
+      "summary": {
+      "en": "An easy coastal walk between Sok Kwu Wan and Yung Shue Wan with beaches, seafood restaurants, and village art along the way.",
+      "zh": "由索罟灣至榕樹灣的輕鬆海岸步道，沿途有沙灘、海鮮餐廳與村落小藝術。",
+      "es": "Paseo costero fácil entre Sok Kwu Wan y Yung Shue Wan con playas y marisquerías.",
+      "fr": "Balade côtière facile entre Sok Kwu Wan et Yung Shue Wan, plages et restaurants de fruits de mer.",
+      "de": "Leichter Küstenweg zwischen Sok Kwu Wan und Yung Shue Wan mit Stränden und Seafood‑Lokalen."
+      },
+      "category": "Landmark",
+      "district": "Islands",
+      "transport": "Ferry from Central to Sok Kwu Wan or Yung Shue Wan",
+      "latitude": 22.2118,
+      "longitude": 114.1387,
+      "photos": ["lamma_family_trail.jpg"],
+      "rating": 4.5
+      },
+      {
+      "name": {
+      "en": "Shau Kei Wan Typhoon Shelter Seafood Stalls",
+      "zh": "筲箕灣避風塘海鮮檔",
+      "es": "Puestos de marisco del refugio de tifones de Shau Kei Wan",
+      "fr": "Échoppes de fruits de mer de l’abri anti‑typhon de Shau Kei Wan",
+      "de": "Seafood‑Stände im Taifunhafen Shau Kei Wan"
+      },
+      "summary": {
+      "en": "Clustered sampans and neon signboards frame classic seafood eateries by the pier. Order stir‑fried clams, typhoon‑shelter crab, and a cold beer.",
+      "zh": "密集小艇與霓虹牌匾映襯碼頭邊的老字號海鮮檔，清炒蜆、避風塘炒蟹配冰啤最對味。",
+      "es": "Sampanes y letreros de neón rodean comedores clásicos junto al muelle. Pide almejas salteadas y cangrejo estilo refugio.",
+      "fr": "Sampans serrés et enseignes néon pour des cantines de fruits de mer au bord du quai. Palourdes sautées et crabe “refuge”.",
+      "de": "Sampans und Neonreklamen rahmen klassische Seafood‑Garküchen am Pier. Gebratene Muscheln und Typhoon‑Shelter‑Krabbe dazu ein kühles Bier."
+      },
+      "category": "Food",
+      "district": "Eastern",
+      "transport": "MTR Shau Kei Wan Exit B2; Walk 6 min",
+      "latitude": 22.2824,
+      "longitude": 114.2253,
+      "photos": ["skw_typhoon_shelter.jpg"],
+      "rating": 4.2
+      },
+      {
+      "name": {
+      "en": "Hakka Walled Village at Lai Chi Wo",
+      "zh": "荔枝窩客家圍村",
+      "es": "Aldea amurallada hakka de Lai Chi Wo",
+      "fr": "Village hakka fortifié de Lai Chi Wo",
+      "de": "Hakka‑Wehrdorf Lai Chi Wo"
+      },
+      "summary": {
+      "en": "An 18th‑century walled village set between feng shui woods and mangroves. Learn traditional clan life, taste Hakka snacks, and hike coastal geopark trails.",
+      "zh": "十八世紀的客家圍村，背靠風水林、前臨紅樹林。了解傳統族群生活，嚐客家小吃，再走海岸地質公園步道。",
+      "es": "Aldea amurallada del siglo XVIII entre bosque feng shui y manglares. Vida clánica, bocados hakka y senderos del geoparque.",
+      "fr": "Village fortifié du XVIIIe siècle entre bois feng shui et mangroves; découverte de la vie clanique hakka et sentiers du géoparc.",
+      "de": "Wehrdorf aus dem 18. Jh. zwischen Feng‑Shui‑Wald und Mangroven. Hakka‑Kultur kosten und Geopark‑Küstenpfade wandern."
+      },
+      "category": "Culture",
+      "district": "North",
+      "transport": "MTR to Fanling; Bus 56K to Wu Kau Tang; Hike 60–90 min",
+      "latitude": 22.5134,
+      "longitude": 114.2554,
+      "photos": ["lai_chi_wo_village.jpg", "lai_chi_wo_mangrove.jpg"],
+      "rating": 4.6
+      },
+      {
+      "name": {
+      "en": "Ma On Shan Family Walk & Quarry Lookout",
+      "zh": "馬鞍山家樂徑與石礦場觀景點",
+      "es": "Sendero familiar de Ma On Shan y mirador de la cantera",
+      "fr": "Sentier familial de Ma On Shan et belvédère de la carrière",
+      "de": "Ma‑On‑Shan‑Family‑Walk & Steinbruch‑Aussicht"
+      },
+      "summary": {
+      "en": "A short hillside path with big views over Tolo Harbour and the mosaic of the old quarry terraces. Great for sunrise and beginner hikers.",
+      "zh": "短程山徑俯瞰吐露港與舊石礦場梯田景觀，適合初學者與看日出。",
+      "es": "Senda corta con vistas al puerto Tolo y terrazas de la antigua cantera. Ideal para principiantes y amaneceres.",
+      "fr": "Court sentier dominant Tolo Harbour et les terrasses de l’ancienne carrière. Idéal pour débutants et le lever du soleil.",
+      "de": "Kurzer Hangweg mit Blick über den Tolo Harbour und die Terrassen des alten Steinbruchs. Perfekt für Einsteiger und Sonnenaufgänge."
+      },
+      "category": "Landmark",
+      "district": "Sha Tin",
+      "transport": "MTR Ma On Shan Exit B; Minibus to Ma On Shan Park; Walk 15 min",
+      "latitude": 22.4278,
+      "longitude": 114.2341,
+      "photos": ["ma_on_shan_lookout.jpg"],
+      "rating": 4.2
+      },
+      {
+      "name": {
+      "en": "Kam Shan Country Park (Monkey Hill)",
+      "zh": "金山郊野公園（猴山）",
+      "es": "Parque Kam Shan (Colina de los Monos)",
+      "fr": "Parc de Kam Shan (colline des singes)",
+      "de": "Kam‑Shan‑Country‑Park (Affenhügel)"
+      },
+      "summary": {
+      "en": "A quick escape near the city known for macaques, wartime relics, and the photogenic Lower Shing Mun Reservoir bridge. Do not feed the monkeys.",
+      "zh": "近城的綠洲，以獼猴、戰時遺跡與具觀景效果的下城門水塘橋聞名。切勿餵飼猴子。",
+      "es": "Escapada rápida con macacos, reliquias de guerra y un fotogénico puente del embalse. No alimentes a los monos.",
+      "fr": "Évasion rapide avec macaques, vestiges de guerre et pont photogénique du réservoir. Ne nourrissez pas les singes.",
+      "de": "Schnelle Naturflucht mit Makaken, Kriegsrelikten und einer fotogenen Brücke. Bitte die Affen nicht füttern."
+      },
+      "category": "Landmark",
+      "district": "Sham Shui Po",
+      "transport": "Bus 81 from Jordan Rd; Trailheads signed",
+      "latitude": 22.3707,
+      "longitude": 114.1528,
+      "photos": ["kam_shan_monkey_hill.jpg"],
+      "rating": 4.1
+      },
+      {
+      "name": {
+      "en": "Ocean Park Hong Kong",
+      "zh": "香港海洋公園",
+      "es": "Ocean Park Hong Kong",
+      "fr": "Ocean Park Hong Kong",
+      "de": "Ocean Park Hongkong"
+      },
+      "summary": {
+      "en": "A marine‑themed amusement park split between a waterfront ‘Waterfront’ zone and the hilltop ‘Summit,’ connected by a scenic cable car and funicular. Mix animal encounters—giant pandas, penguins, aquariums—with roller coasters, a cliffside Ferris wheel, and seasonal shows. Family‑friendly areas balance the thrill rides, and ocean views are spectacular on clear days.",
+      "zh": "以海洋為主題的綜合樂園，分為「海濱樂園」與山上的「高峰樂園」，以纜車與海洋列車連接。園內結合動物展館（大熊貓、企鵝、水族館）與雲霄飛車、臨崖摩天輪及季節表演；親子區與刺激設施兼備，天晴時海景尤佳。",
+      "es": "Parque de atracciones de temática marina dividido en ‘Waterfront’ y ‘Summit’, unidos por teleférico y funicular. Combina encuentros con animales—pandas, pingüinos, acuarios—con montañas rusas, noria en acantilado y espectáculos de temporada. Vistas al mar y zonas familiares equilibran la adrenalina.",
+      "fr": "Parc de loisirs sur le thème marin, scindé entre le ‘Waterfront’ et le ‘Summit’, reliés par téléphérique et funiculaire. Rencontres animales—pandas, manchots, aquariums—mêlées à des montagnes russes, une grande roue en falaise et des spectacles saisonniers. Superbes vues sur l’océan par temps clair.",
+      "de": "Freizeitpark mit Meeres‑Thema, aufgeteilt in ‘Waterfront’ und ‘Summit’, verbunden per Seilbahn und Standseilbahn. Tierbegegnungen—Pandas, Pinguine, Aquarien—plus Achterbahnen, ein Klippen‑Riesenrad und saisonale Shows. Familienbereiche balancieren den Nervenkitzel; Meeresblicke sind eindrucksvoll."
+      },
+      "category": "Landmark",
+      "district": "Southern",
+      "transport": "MTR Ocean Park Station (South Island Line)",
+      "latitude": 22.2479,
+      "longitude": 114.1757,
+      "photos": ["ocean_park_1.jpg","ocean_park_cc.jpg", "ocean_park_panda.jpg"],
+      "rating": 4.9
+      },
+      {
+      "name": {
+      "en": "Hong Kong Disneyland",
+      "zh": "香港迪士尼樂園",
+      "es": "Hong Kong Disneyland",
+      "fr": "Hong Kong Disneyland",
+      "de": "Hong Kong Disneyland"
+      },
+      "summary": {
+      "en": "A compact Disney park with classic lands plus unique areas like World of Frozen. Expect parades, castle projections, and fireworks on select nights, alongside family rides, character meet‑and‑greets, and themed snacks. The dedicated MTR line and nearby hotels make visits easy for kids and first‑timers.",
+      "zh": "規模精緻的迪士尼樂園，除經典園區外亦有「冰雪奇緣世界」等特色主題。白天有巡遊，特定晚上有城堡投影與煙火；豐富的親子設施、角色見面與主題小食適合首次到訪與親子遊。專線港鐵與園區酒店使行程便利。",
+      "es": "Parque Disney compacto con zonas clásicas y áreas únicas como World of Frozen. Desfiles, proyecciones en el castillo y fuegos artificiales algunas noches; atracciones familiares, personajes y bocados temáticos. La línea de MTR dedicada y los hoteles cercanos facilitan la visita.",
+      "fr": "Parc Disney à taille humaine avec les lands classiques et des zones uniques comme World of Frozen. Défilés, projections sur le château et feux d’artifice certains soirs, attractions familiales, personnages et en‑cas thématiques. Ligne MTR dédiée et hôtels à proximité pour une visite facile.",
+      "de": "Kompakter Disney‑Park mit klassischen Bereichen und einzigartigen Zonen wie World of Frozen. Paraden, Schloss‑Projektionen und an ausgewählten Abenden Feuerwerk, dazu Familienfahrten, Charakter‑Treffen und thematische Snacks. Eigene MTR‑Linie und nahe Hotels erleichtern den Besuch."
+      },
+      "category": "Landmark",
+      "district": "Islands",
+      "transport": "MTR Disneyland Resort Line to Disneyland Resort Station",
+      "latitude": 22.3132,
+      "longitude": 114.0416,
+      "photos": ["disneyland_hk_1.jpg", "disney_castle_night.jpg","disney_frozen.jpg"],
+      "rating": 5
+      }
+    ]
